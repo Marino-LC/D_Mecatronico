@@ -1,5 +1,5 @@
 # Universidad Nacional Autónoma de México — Facultad de Ingeniería
-## Diseño Mecatrónico
+## Diseño Mecatrónico y Robótica 
 ### Manipulador de 3 GDL + gripper sobre riel lineal — ROS 2 Jazzy, Gazebo Harmonic y ESP32
 
 Diseñado y ensamblado por:
