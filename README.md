@@ -327,19 +327,7 @@ cd src/arm_description/scripts
 python3 interfaz_trayectoria.py --demo
 ```
 
-### 9. Guion sugerido para el video (máx. 8 min)
-
-| Tiempo | Contenido |
-|---|---|
-| 0:00 – 0:45 | **Objetivo del robot:** trazar una recta y un semiarco sobre el plano inclinado; mostrar el modelo en Gazebo |
-| 0:45 – 2:00 | **Características generales:** 4 GDL + gripper, actuadores propuestos, sensores de posición, arquitectura del lazo de torque (diagrama de la sección 2) |
-| 2:00 – 3:15 | **Control:** modelo del motor, especificaciones $t_p$ = 1 s y $t_s$ = 2 s, tabla de ganancias y gráficas de escalón y rampa |
-| 3:15 – 4:00 | **Forma de operar:** `ros2 launch`, arranque a *home*, botones de la interfaz y qué muestra cada panel |
-| 4:00 – 5:30 | **Corrida 1 — recta:** Gazebo y la interfaz lado a lado; señalar tipo de trayectoria, posición y velocidad en vivo |
-| 5:30 – 7:00 | **Corrida 2 — semiarco:** igual; comentar el error de seguimiento y los pares |
-| 7:00 – 8:00 | Cierre: resultados (errores máximos), limitaciones y siguientes pasos |
-
-### 10. Limitaciones y pendientes
+### 9. Limitaciones y pendientes
 
 - **Gazebo:** el controlador, las trayectorias y la interfaz se validaron con la simulación en Python de la dinámica del mismo xacro; el xacro se verificó expandiéndolo en sus tres modos. **El lanzamiento completo en Gazebo Harmonic no se pudo ejecutar en el entorno donde se preparó esta entrega** (sin ROS 2 instalado), así que el primer `ros2 launch` debe revisarse en la máquina del equipo. Ver [Solución de Problemas](#solución-de-problemas-comunes).
 - **Parámetros estimados:** $L_a$, $J_m$ y $B$ de los servos (marcados ⚠). Con valores medidos basta volver a correr `diseno_pid.py`.
